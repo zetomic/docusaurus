@@ -15,4 +15,4 @@ The code is vendored from the source modules of:
 | `src/react-router-config` | `react-router-config` | 5.1.1   |
 | `src/history`             | `history`             | 4.10.1  |
 
-The only changes are the ones their build applied: imports between these packages are relative, and the `__DEV__` and `process.env.BUILD_FORMAT` build constants are replaced.
+The only changes are the ones their build applied: imports between these packages are relative, relative imports have a `.js` extension, and the `__DEV__` and `process.env.BUILD_FORMAT` build constants are replaced.
