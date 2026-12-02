@@ -3,6 +3,6 @@
 // Copyright (c) 2017-2019 James Kyle <me@thejameskyle.com>
 // https://github.com/StringEpsilon/mini-create-react-context
 import React from "react";
-import createReactContext from "./miniCreateReactContext";
+import createReactContext from "./miniCreateReactContext.js";
 
 export default React.createContext || createReactContext;

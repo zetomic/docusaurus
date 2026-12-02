@@ -1,4 +1,4 @@
-import { createLocation } from "history";
+import { createLocation } from "../../history/index.js";
 
 export const resolveToLocation = (to, currentLocation) =>
   typeof to === "function" ? to(currentLocation) : to;

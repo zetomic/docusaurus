@@ -1,6 +1,6 @@
 import React from "react";
-import { __RouterContext as RouterContext } from "react-router";
-import { createPath } from 'history';
+import { __RouterContext as RouterContext } from "../react-router/index.js";
+import { createPath } from '../history/index.js';
 import PropTypes from "prop-types";
 import invariant from "tiny-invariant";
 import {
@@ -65,7 +65,7 @@ const LinkAnchor = forwardRef(
   }
 );
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   LinkAnchor.displayName = "LinkAnchor";
 }
 
@@ -122,7 +122,7 @@ const Link = forwardRef(
   }
 );
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   const toType = PropTypes.oneOfType([
     PropTypes.string,
     PropTypes.object,

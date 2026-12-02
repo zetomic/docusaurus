@@ -13,7 +13,7 @@ export {
   useLocation,
   useParams,
   useRouteMatch
-} from "react-router";
+} from "../react-router/index.js";
 
 export { default as BrowserRouter } from "./BrowserRouter.js";
 export { default as HashRouter } from "./HashRouter.js";

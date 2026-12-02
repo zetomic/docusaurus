@@ -8,7 +8,7 @@ import matchPath from "./matchPath.js";
 const useContext = React.useContext;
 
 export function useHistory() {
-  if (__DEV__) {
+  if (process.env.NODE_ENV !== "production") {
     invariant(
       typeof useContext === "function",
       "You must use React >= 16.8 in order to use useHistory()"
@@ -19,7 +19,7 @@ export function useHistory() {
 }
 
 export function useLocation() {
-  if (__DEV__) {
+  if (process.env.NODE_ENV !== "production") {
     invariant(
       typeof useContext === "function",
       "You must use React >= 16.8 in order to use useLocation()"
@@ -30,7 +30,7 @@ export function useLocation() {
 }
 
 export function useParams() {
-  if (__DEV__) {
+  if (process.env.NODE_ENV !== "production") {
     invariant(
       typeof useContext === "function",
       "You must use React >= 16.8 in order to use useParams()"
@@ -42,7 +42,7 @@ export function useParams() {
 }
 
 export function useRouteMatch(path) {
-  if (__DEV__) {
+  if (process.env.NODE_ENV !== "production") {
     invariant(
       typeof useContext === "function",
       "You must use React >= 16.8 in order to use useRouteMatch()"

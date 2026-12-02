@@ -1,6 +1,6 @@
 import React from "react";
-import { Router } from "react-router";
-import { createBrowserHistory as createHistory } from "history";
+import { Router } from "../react-router/index.js";
+import { createBrowserHistory as createHistory } from "../history/index.js";
 import PropTypes from "prop-types";
 import warning from "tiny-warning";
 
@@ -15,7 +15,7 @@ class BrowserRouter extends React.Component {
   }
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   BrowserRouter.propTypes = {
     basename: PropTypes.string,
     children: PropTypes.node,

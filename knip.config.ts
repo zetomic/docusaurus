@@ -62,6 +62,10 @@ const config: KnipConfig = ({
   // Fail on useless configuration entries
   treatConfigHintsAsErrors: true,
   ignore: ['**/__fixtures__/**'],
+  ignoreIssues: {
+    // TODO remove the unused vendored code, see https://github.com/meta/docusaurus/issues/13080
+    'packages/docusaurus-react-router/src/*/**': ['exports'],
+  },
   ignoreDependencies: [
     // Docusaurus client API aliases, see packages/docusaurus/src/client/exports
     // Plugins and themes depend on @docusaurus/core for these aliases

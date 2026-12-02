@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { createMemoryHistory as createHistory } from "history";
+import { createMemoryHistory as createHistory } from "../history/index.js";
 import warning from "tiny-warning";
 
 import Router from "./Router.js";
@@ -16,7 +16,7 @@ class MemoryRouter extends React.Component {
   }
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   MemoryRouter.propTypes = {
     initialEntries: PropTypes.array,
     initialIndex: PropTypes.number,

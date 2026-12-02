@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { createLocation, createPath } from "history";
+import { createLocation, createPath } from "../history/index.js";
 import invariant from "tiny-invariant";
 import warning from "tiny-warning";
 
@@ -83,7 +83,7 @@ class StaticRouter extends React.Component {
   }
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   StaticRouter.propTypes = {
     basename: PropTypes.string,
     context: PropTypes.object,

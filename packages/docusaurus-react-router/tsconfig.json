@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "composite": false,
+    "declaration": false,
+    "jsx": "react",
+    "jsxImportSource": null
+  },
+  "include": ["src"]
+}

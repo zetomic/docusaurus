@@ -35,7 +35,7 @@ function withRouter(Component) {
   C.displayName = displayName;
   C.WrappedComponent = Component;
 
-  if (__DEV__) {
+  if (process.env.NODE_ENV !== "production") {
     C.propTypes = {
       wrappedComponentRef: PropTypes.oneOfType([
         PropTypes.string,

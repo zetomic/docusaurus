@@ -1,0 +1,41 @@
+{
+  "name": "@docusaurus/react-router",
+  "version": "4.0.0",
+  "description": "The React Router v5 fork used by Docusaurus.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./src/types.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meta/docusaurus.git",
+    "directory": "packages/docusaurus-react-router"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@types/history": "catalog:",
+    "@types/react-router-config": "catalog:",
+    "@types/react-router-dom": "catalog:",
+    "hoist-non-react-statics": "catalog:",
+    "path-to-regexp": "catalog:",
+    "prop-types": "catalog:",
+    "react-is": "catalog:",
+    "resolve-pathname": "catalog:",
+    "tiny-invariant": "catalog:",
+    "tiny-warning": "catalog:",
+    "value-equal": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
+  },
+  "engines": {
+    "node": ">=26.13"
+  }
+}

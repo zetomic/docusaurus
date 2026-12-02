@@ -40,7 +40,7 @@ function Prompt({ message, when = true }) {
   );
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   const messageType = PropTypes.oneOfType([PropTypes.func, PropTypes.string]);
 
   Prompt.propTypes = {

@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { createLocation, locationsAreEqual } from "history";
+import { createLocation, locationsAreEqual } from "../history/index.js";
 import invariant from "tiny-invariant";
 
 import Lifecycle from "./Lifecycle.js";
@@ -61,7 +61,7 @@ function Redirect({ computedMatch, to, push = false }) {
   );
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   Redirect.propTypes = {
     push: PropTypes.bool,
     from: PropTypes.string,

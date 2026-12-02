@@ -1,6 +1,6 @@
 import React from "react";
-import { Router } from "react-router";
-import { createHashHistory as createHistory } from "history";
+import { Router } from "../react-router/index.js";
+import { createHashHistory as createHistory } from "../history/index.js";
 import PropTypes from "prop-types";
 import warning from "tiny-warning";
 
@@ -15,7 +15,7 @@ class HashRouter extends React.Component {
   }
 }
 
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   HashRouter.propTypes = {
     basename: PropTypes.string,
     children: PropTypes.node,

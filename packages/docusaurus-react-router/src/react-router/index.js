@@ -1,12 +1,12 @@
-if (__DEV__) {
+if (process.env.NODE_ENV !== "production") {
   if (typeof window !== "undefined") {
     const global = window;
     const key = "__react_router_build__";
     const buildNames = { cjs: "CommonJS", esm: "ES modules", umd: "UMD" };
 
-    if (global[key] && global[key] !== process.env.BUILD_FORMAT) {
+    if (global[key] && global[key] !== "esm") {
       const initialBuildName = buildNames[global[key]];
-      const secondaryBuildName = buildNames[process.env.BUILD_FORMAT];
+      const secondaryBuildName = buildNames["esm"];
 
       // TODO: Add link to article that explains in detail how to avoid
       // loading 2 different builds.
@@ -17,7 +17,7 @@ if (__DEV__) {
       );
     }
 
-    global[key] = process.env.BUILD_FORMAT;
+    global[key] = "esm";
   }
 }
 
