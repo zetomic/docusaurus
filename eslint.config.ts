@@ -78,6 +78,8 @@ const ignores = globalIgnores([
   'website/_dogfooding/_swizzle_theme_tests',
   'website/_dogfooding/_asset-tests/badSyntax.js',
   'packages/docusaurus-plugin-ideal-image/src/theme/IdealImageLegacy',
+  // Vendored React Router v5, see packages/docusaurus-react-router/README.md
+  'packages/docusaurus-react-router/src/*/',
 ]);
 
 export default defineConfig(plugins, rules, ignores, {

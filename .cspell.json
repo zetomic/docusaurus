@@ -32,6 +32,7 @@
     "patches",
     "packages/docusaurus-theme-translations/locales",
     "packages/docusaurus-plugin-ideal-image/src/theme/IdealImageLegacy",
+    "packages/docusaurus-react-router/src/*/",
     "package.json",
     "pnpm-lock.yaml",
     "pnpm-workspace.yaml",

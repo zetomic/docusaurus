@@ -18,6 +18,7 @@
     "packages/lqip-loader/lib/",
     "packages/docusaurus/lib/",
     "packages/docusaurus-*/lib/*",
+    "packages/docusaurus-react-router/src/*/",
 
     "packages/create-docusaurus/lib/*",
     "!packages/create-docusaurus/src/**",
