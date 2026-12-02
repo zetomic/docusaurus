@@ -11,7 +11,7 @@ import type {ReactNode} from 'react';
 import {render as renderRTL} from '@testing-library/react';
 import '@testing-library/jest-dom/vitest';
 import {fromPartial} from '@total-typescript/shoehorn';
-import {MemoryRouter, StaticRouter} from 'react-router-dom';
+import {MemoryRouter, StaticRouter} from '@docusaurus/react-router';
 import Link from '../Link';
 import ExecutionEnvironment from '../ExecutionEnvironment';
 import {Context} from '../../docusaurusContext';

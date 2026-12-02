@@ -56,12 +56,11 @@
     "webpack": "catalog:"
   },
   "devDependencies": {
+    "@docusaurus/react-router": "workspace:*",
     "@total-typescript/shoehorn": "catalog:dev",
     "@types/picomatch": "catalog:dev",
-    "@types/react-router-dom": "catalog:",
     "commander": "catalog:",
-    "picomatch": "catalog:",
-    "react-router-dom": "catalog:"
+    "picomatch": "catalog:"
   },
   "peerDependencies": {
     "react": "catalog:",

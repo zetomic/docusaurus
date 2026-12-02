@@ -45,11 +45,10 @@
   },
   "devDependencies": {
     "@docusaurus/core": "workspace:*",
+    "@docusaurus/react-router": "workspace:*",
     "@docusaurus/types": "workspace:*",
     "@total-typescript/shoehorn": "catalog:dev",
-    "@types/react-router-dom": "catalog:",
-    "lodash": "catalog:",
-    "react-router-dom": "catalog:"
+    "lodash": "catalog:"
   },
   "peerDependencies": {
     "react": "catalog:",

@@ -6,14 +6,14 @@
  */
 
 import {describe, expect, it, vi} from 'vitest';
-import * as reactRouterConfig from 'react-router-config';
+import * as reactRouterConfig from '@docusaurus/react-router';
 import {handleBrokenLinks} from '../brokenLinks';
 import type {RouteConfig} from '@docusaurus/types';
 
-vi.mock('react-router-config', async () => {
-  const actual = await vi.importActual<typeof import('react-router-config')>(
-    'react-router-config',
-  );
+vi.mock('@docusaurus/react-router', async () => {
+  const actual = await vi.importActual<
+    typeof import('@docusaurus/react-router')
+  >('@docusaurus/react-router');
 
   return {
     ...actual,

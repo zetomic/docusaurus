@@ -6,7 +6,7 @@
  */
 
 import React, {type ReactNode} from 'react';
-import {Route} from 'react-router-dom';
+import {Route} from '@docusaurus/react-router';
 import ClientLifecyclesDispatcher, {
   dispatchLifecycleAction,
 } from './ClientLifecyclesDispatcher';

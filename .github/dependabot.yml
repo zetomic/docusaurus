@@ -61,12 +61,6 @@ updates:
         patterns:
           - '@types/react'
           - '@types/react-dom'
-      # react-router-dom pins an exact react-router version
-      # Mixing versions duplicates react-router and its Router context
-      react-router:
-        patterns:
-          - 'react-router'
-          - 'react-router-dom'
       # Workbox packages pin an exact workbox-core version
       # Mixing versions bundles duplicate workbox-core copies in the service worker
       workbox:
@@ -83,11 +77,11 @@ updates:
         patterns:
           - '@babel/*'
     ignore:
-      # React Router majors need a manual migration, planned for Docusaurus v4
-      # See https://github.com/meta/docusaurus/issues/11719
-      - dependency-name: 'react-router'
+      # The vendored React Router v5 code relies on these exact majors
+      # TODO remove them from @docusaurus/react-router, see https://github.com/meta/docusaurus/issues/13080
+      - dependency-name: 'path-to-regexp'
         update-types: ['version-update:semver-major']
-      - dependency-name: 'react-router-dom'
+      - dependency-name: 'react-is'
         update-types: ['version-update:semver-major']
       # We postponed the Babel 8 upgrade, and may drop Babel support instead
       # See https://github.com/meta/docusaurus/pull/12408
